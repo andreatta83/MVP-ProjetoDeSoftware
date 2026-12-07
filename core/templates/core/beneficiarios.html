@@ -1,1 +1,1 @@
-{% for b in beneficiarios %}{{ b.nome }}{% endfor %}
+{% extends "core/base.html" %}{% block content %}<h1 class="h3 fw-bold mb-3">Beneficiários (RF02 / RF03)</h1><div class="card p-3"><table class="table"><thead><tr><th>ID</th><th>Nome</th><th>Nascimento</th><th>Telefone</th><th>Status</th></tr></thead><tbody>{% for b in beneficiarios %}<tr><td>#{{ b.id }}</td><td class="fw-bold">{{ b.nome }}</td><td>{{ b.data_nascimento|date:"d/m/Y" }}</td><td>{{ b.telefone }}</td><td>✅ Ativo</td></tr>{% endfor %}</tbody></table></div>{% endblock %}

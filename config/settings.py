@@ -25,7 +25,10 @@ SECRET_KEY = "django-insecure-+o2n4fwk!5c%(z9blp^=l(kx_c15sr07a#)#r5e$^8n!-u58t#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
+CSRF_TRUSTED_ORIGINS = ["https://*.app.github.dev", "https://localhost:8000", "http://localhost:8000"]
+LOGIN_URL = "/login/"
+LOGIN_REDIRECT_URL = "/"
 
 
 # Application definition
